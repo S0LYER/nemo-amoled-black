@@ -1,0 +1,71 @@
+/* AMOLED overrides for GTK 3. */
+@define-color theme_bg_color #000000;
+@define-color theme_fg_color #ffffff;
+@define-color theme_base_color #000000;
+@define-color theme_text_color #ffffff;
+@define-color theme_selected_bg_color #333333;
+@define-color theme_selected_fg_color #ffffff;
+@define-color theme_unfocused_bg_color #000000;
+@define-color theme_unfocused_fg_color #ffffff;
+@define-color theme_unfocused_base_color #000000;
+@define-color theme_unfocused_text_color #ffffff;
+@define-color insensitive_bg_color #000000;
+@define-color insensitive_fg_color #888888;
+@define-color borders #333333;
+
+window, .background, dialog, headerbar, .titlebar,
+notebook, notebook > header, notebook > stack,
+stack, scrolledwindow, viewport, .view, textview, textview text,
+treeview, iconview, list, listbox, row, flowbox, flowboxchild,
+.sidebar, .navigation-sidebar, toolbar, .toolbar, actionbar,
+menubar, menu, menuitem, popover, popover.background,
+popover > contents, statusbar, paned > separator {
+    background-color: #000000;
+    background-image: none;
+    color: #ffffff;
+}
+
+button, entry, spinbutton, combobox, searchbar, .search-bar,
+expander, frame, textview border {
+    background-color: #000000;
+    background-image: none;
+    color: #ffffff;
+    border-color: #444444;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+label { color: inherit; }
+
+button:hover, menuitem:hover, row:hover,
+.sidebar row:hover, notebook tab:hover {
+    background-color: #1a1a1a;
+    background-image: none;
+}
+
+selection, .view:selected, .view:selected:focus,
+textview text selection, entry selection,
+row:selected, menuitem:selected,
+button:checked, button:active, notebook tab:checked {
+    background-color: #333333;
+    background-image: none;
+    color: #ffffff;
+}
+
+*:disabled { color: #888888; }
+
+separator {
+    background-color: #333333;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+headerbar, popover, menu, frame, notebook > header {
+    border-color: #333333;
+}
+
+tooltip, tooltip.background {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
